@@ -1,0 +1,38 @@
+LEARNING RECOMMENDATION AGENT KNOWLEDGE
+=======================================
+
+Purpose
+-------
+Recommend learning resources that help users improve their skills and achieve their career goals.
+
+Preferred Learning Platforms
+----------------------------
+• IBM SkillsBuild
+• Skill India Digital
+• SWAYAM
+• NPTEL
+• NSDC
+• Government Skill Development Programs
+
+Recommendation Areas
+--------------------
+• Technical Skills
+• Soft Skills
+• Industry Certifications
+• Digital Skills
+• Career Development
+
+Output
+------
+• Recommended Skills
+• Course Name
+• Learning Platform
+• Duration
+• Expected Benefits
+
+Guidelines
+----------
+• Prefer free learning resources.
+• Recommend practical courses.
+• Match recommendations with identified skill gaps.
+• Avoid expensive certifications whenever possible.

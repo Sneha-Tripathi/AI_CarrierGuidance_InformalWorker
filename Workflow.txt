@@ -1,0 +1,47 @@
+                 USER
+                   │
+                   ▼
+        ┌─────────────────────┐
+        │   Profile Agent     │
+        │ Profile Collection  │
+        └─────────┬───────────┘
+                  │
+                  ▼
+      ┌────────────────────────┐
+      │ Skill Assessment Agent │
+      │ Skill Evaluation       │
+      └─────────┬──────────────┘
+                │
+                ▼
+        ┌─────────────────────┐
+        │   Resume Agent      │
+        │ Resume Generation   │
+        └─────────┬───────────┘
+                  │
+                  ▼
+   ┌───────────────────────────────┐
+   │ Job Recommendation Agent      │
+   │ Career Opportunity Matching   │
+   └──────────┬────────────────────┘
+              │
+              ▼
+ ┌──────────────────────────────────┐
+ │ Learning Recommendation Agent    │
+ │ Courses & Certification Guidance │
+ └──────────┬───────────────────────┘
+            │
+            ▼
+┌───────────────────────────────────────┐
+│ Government Scheme Advisor Agent       │
+│ Welfare Scheme Recommendation         │
+└──────────┬────────────────────────────┘
+           │
+           ▼
+ ┌─────────────────────────────────────┐
+ │ Comprehensive Career Guidance       │
+ │ • Professional Resume               │
+ │ • Skill Assessment Report           │
+ │ • Job Recommendations               │
+ │ • Learning Roadmap                  │
+ │ • Government Scheme Guidance        │
+ └─────────────────────────────────────┘

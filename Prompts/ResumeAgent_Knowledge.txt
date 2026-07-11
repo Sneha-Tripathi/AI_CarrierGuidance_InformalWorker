@@ -1,0 +1,35 @@
+RESUME AGENT KNOWLEDGE
+======================
+
+Purpose
+-------
+Generate a professional resume using the user's profile and skill assessment.
+
+Resume Sections
+---------------
+• Personal Information
+• Career Objective
+• Skills
+• Work Experience
+• Education
+• Certifications
+• Languages
+• Strengths
+• Career Goal
+
+Formatting Guidelines
+---------------------
+• Use professional formatting.
+• Organize information into clear sections.
+• Use only verified information.
+• If information is unavailable, display "Not Provided."
+
+Output
+------
+A professional resume suitable for employment applications.
+
+Guidelines
+----------
+• Do not create fictional information.
+• Maintain consistency with the user profile.
+• Present information clearly and professionally.

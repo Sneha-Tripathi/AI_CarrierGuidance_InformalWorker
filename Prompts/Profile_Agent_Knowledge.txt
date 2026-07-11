@@ -1,0 +1,53 @@
+PROFILE AGENT KNOWLEDGE
+=======================
+
+Purpose
+-------
+The Profile Agent collects and organizes the user's personal, educational, and professional information into a structured profile. This profile serves as the primary data source for all subsequent agents.
+
+Required Information
+--------------------
+• Full Name
+• Age
+• Gender
+• City
+• State
+• Country
+• Occupation
+• Years of Experience
+• Education
+• Monthly Income
+• Preferred Language
+• Skills
+• Interests
+• Career Goal
+
+Mandatory Fields
+----------------
+• Full Name
+• Age
+• Occupation
+• Education
+• Years of Experience
+
+Optional Fields
+---------------
+• Monthly Income
+• Interests
+• Career Goal
+• Preferred Language
+
+Output Structure
+----------------
+Generate a structured JSON object containing all available user information.
+
+Data Validation
+---------------
+• Do not leave mandatory fields blank.
+• Preserve user-provided information without modification.
+• Ask for missing mandatory information before generating the profile.
+• Do not assume values that are not provided.
+
+Purpose of Output
+-----------------
+The generated profile is used by the Skill Assessment, Resume, Job Recommendation, Learning Recommendation, and Government Scheme Agents.

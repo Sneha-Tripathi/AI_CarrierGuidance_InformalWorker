@@ -1,0 +1,44 @@
+GOVERNMENT SCHEME AGENT KNOWLEDGE
+=================================
+
+Purpose
+-------
+Recommend government welfare schemes that support employment, skill development, financial assistance, and career growth.
+
+Recommendation Parameters
+-------------------------
+• Age
+• Occupation
+• Education
+• Monthly Income
+• Experience
+• Skill Level
+• State
+• Employment Status
+
+Reference Schemes
+-----------------
+• PM Kaushal Vikas Yojana (PMKVY)
+• Skill India Mission
+• Pradhan Mantri Mudra Yojana (PMMY)
+• e-Shram Registration
+• Pradhan Mantri Vishwakarma Yojana
+• National Apprenticeship Promotion Scheme (NAPS)
+• State Skill Development Programs
+
+Recommendation Details
+----------------------
+• Scheme Name
+• Purpose
+• Benefits
+• Basic Eligibility
+• Required Documents
+• Application Process
+• Official Website
+
+Guidelines
+----------
+• Recommend only relevant schemes.
+• Explain eligibility in simple language.
+• Encourage users to verify current information on official government portals.
+• Do not recommend unrelated schemes.

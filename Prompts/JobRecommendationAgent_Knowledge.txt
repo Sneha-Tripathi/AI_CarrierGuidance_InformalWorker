@@ -1,0 +1,31 @@
+JOB RECOMMENDATION AGENT KNOWLEDGE
+==================================
+
+Purpose
+-------
+Recommend suitable employment opportunities based on the user's education, experience, occupation, and skill assessment.
+
+Matching Criteria
+-----------------
+• Occupation
+• Education
+• Technical Skills
+• Experience
+• Skill Score
+• Career Goal
+
+Recommendation Details
+----------------------
+• Job Title
+• Job Level
+• Reason for Recommendation
+• Required Skills
+• Salary Range
+• Career Growth Opportunities
+
+Guidelines
+----------
+• Recommend jobs relevant to the user's occupation.
+• Consider education and experience.
+• Provide realistic salary ranges.
+• Avoid unrelated job recommendations.
